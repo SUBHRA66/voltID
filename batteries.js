@@ -61,7 +61,6 @@ function renderBattery(id) {
   document.body.innerHTML = `
     <header class="topbar">
       <a class="topbar-mark" href="index.html"><span class="mark-volt">Volt</span>ID</a>
-      <a class="topbar-back" href="index.html">← All Units</a>
     </header>
     <main class="page">
       <p class="bpan-label">Battery Pack Aadhaar Number</p>
